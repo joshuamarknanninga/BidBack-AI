@@ -1,0 +1,1 @@
+export default function Settings({ onPortal, loading, message }) { return <main className="page"><section className="card"><h2>Settings</h2><p>Current Plan: MVP Trial</p><p>Subscription Status: Active locally</p><button className="btn primary" disabled={loading} onClick={onPortal}>Manage Subscription</button>{message && <p>{message}</p>}</section></main>; }
